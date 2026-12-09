@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOIN Cinnamon Export Lanka — Pure Ceylon Cinnamon Since 2010</title>
+  <meta name="description" content="SOIN Cinnamon Export Lanka — direct estate and master peeler exporter of pure Ceylon cinnamon quills, powder and oils from Uragasmanhandiya, Sri Lanka, since 2010." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SOIN Cinnamon Export Lanka — Pure Ceylon Cinnamon Since 2010" />
+  <meta property="og:description" content="Pure Ceylon cinnamon quills, powder and essential oils, exported direct from Sri Lanka." />
+  <meta name="theme-color" content="#1A0F09" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232A1A12'/%3E%3Cpath d='M12 24C14 17 19 12 25 10C23 16 18 21 12 24Z' fill='%23E0953A' fill-opacity='.3' stroke='%23E0953A' stroke-width='1.7'/%3E%3Cpath d='M10 26L18 18' stroke='%23E0953A' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <!-- Google Fonts: Bricolage Grotesque & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F6F2EC',
+            creamDark: '#ECE5DA',
+            roast: '#2A1A12',
+            espresso: '#1A0F09',
+            amberSpice: '#E0953A',
+            amberHover: '#C87E25',
+            barkMid: '#5A3A28',
+            barkMuted: '#7B6658',
+            leafDeep: '#243B27'
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+          boxShadow: {
+            editorial: '0 20px 50px -15px rgba(26, 15, 9, 0.14)',
+            amberGlow: '0 10px 30px -5px rgba(224, 149, 58, 0.4)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Custom editorial styles, subtle grain, and reveal animations */
+    body {
+      background-color: #F6F2EC;
+      color: #2A1A12;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Bricolage Grotesque', sans-serif;
+    }
+
+    /* Subtle tactile paper texture overlay */
+    .paper-grain {
+      background-image: radial-gradient(rgba(42, 26, 18, 0.045) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* Scroll reveal states */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Gentle floating botanical animation */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(1.5deg); }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 7s ease-in-out infinite;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F6F2EC;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #5A3A28;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E0953A;
+    }
+  </style>
+</head>
+<body class="paper-grain selection:bg-amberSpice selection:text-espresso">
+
+  <!-- Topbar: Dark Espresso (#1A0F09) -->
+  <div class="bg-espresso text-cream/90 text-xs sm:text-sm border-b border-cream/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 sm:gap-4">
+        <span class="inline-flex items-center gap-1.5 text-amberSpice font-medium">
+          <!-- Small SVG Leaf Pin -->
+          <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          Uragasmanhandiya, Sri Lanka
+        </span>
+        <span class="hidden md:inline text-cream/30">|</span>
+        <span class="hidden md:inline text-cream/75">Direct Estate &amp; Master Peeler Export Since 2010</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+94776965820" class="inline-flex items-center gap-1.5 hover:text-amberSpice transition-colors font-medium">
+          <svg class="w-3.5 h-3.5 text-amberSpice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +94 77 696 5820
+        </a>
+        <button onclick="openInquiryModal()" class="bg-amberSpice hover:bg-amberHover text-espresso font-semibold px-3 py-1 rounded-full text-xs transition-all cursor-pointer">
+          Export Inquiry
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Navigation -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-roast/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 py-3 flex items-center justify-between">
+      <!-- Brand Wordmark & Emblem -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-roast text-amberSpice flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <!-- Custom SVG Monogram & Quill Emblem -->
+          <svg class="w-6 h-6" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="15" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>
+            <path d="M12 24C14 17 19 12 25 10C23 16 18 21 12 24Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M10 26L18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M15 13C17 11 20 11 22 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-roast leading-none">
+            SOIN <span class="text-amberSpice">CINNAMON</span>
+          </div>
+          <div class="text-[11px] uppercase tracking-[0.2em] text-barkMuted font-medium mt-0.5">
+            Export Lanka • Est. 2010
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-roast/85">
+        <a href="#grades" class="hover:text-amberSpice transition-colors">Grades &amp; Products</a>
+        <a href="#craft" class="hover:text-amberSpice transition-colors">Ceylon Craft</a>
+        <a href="#heritage" class="hover:text-amberSpice transition-colors">Heritage (2010–2026)</a>
+        <a href="#export-desk" class="hover:text-amberSpice transition-colors">Export &amp; Contact</a>
+      </nav>
+
+      <!-- Desktop & Mobile CTA -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="openInquiryModal()" class="hidden sm:inline-flex items-center gap-2 bg-roast hover:bg-espresso text-cream font-medium text-sm px-5 py-2.5 rounded-full transition-all shadow-sm cursor-pointer">
+          <span>Request FOB Quote</span>
+          <svg class="w-4 h-4 text-amberSpice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-creamDark text-roast hover:bg-roast/10 transition-colors cursor-pointer">
+          <svg id="menuIconOpen" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-roast/10 px-4 py-4 space-y-3">
+      <a href="#grades" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-creamDark font-medium text-roast">Grades &amp; Products</a>
+      <a href="#craft" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-creamDark font-medium text-roast">Ceylon Craft</a>
+      <a href="#heritage" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-creamDark font-medium text-roast">Heritage (2010–2026)</a>
+      <a href="#export-desk" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-creamDark font-medium text-roast">Export &amp; Contact</a>
+      <button onclick="closeMobileMenu(); openInquiryModal();" class="w-full mt-2 bg-amberSpice hover:bg-amberHover text-espresso font-semibold py-3 rounded-xl text-center transition-colors cursor-pointer">
+        Open Export Inquiry Modal
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH LAYERED PARALLAX & CUSTOM BOTANICAL SVG -->
+  <section class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+    <!-- Parallax Botanical Background Layer 1 (Distant Leaves) -->
+    <div id="parallaxBack" class="pointer-events-none absolute -top-12 -right-20 w-[420px] sm:w-[620px] opacity-20 transition-transform duration-150 ease-out">
+      <svg viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M490 80C360 110 250 220 190 360C150 450 130 530 120 580" stroke="#243B27" stroke-width="3" stroke-linecap="round"/>
+        <!-- Cinnamomum verum 3-veined leaves -->
+        <path d="M350 185C390 120 480 105 535 130C515 190 440 230 350 185Z" fill="#243B27" fill-opacity="0.35" stroke="#243B27" stroke-width="2"/>
+        <path d="M350 185C415 165 475 148 535 130" stroke="#243B27" stroke-width="1.5"/>
+        <path d="M350 185C405 140 465 125 535 130" stroke="#243B27" stroke-width="1.2"/>
+        <path d="M350 185C410 185 470 165 535 130" stroke="#243B27" stroke-width="1.2"/>
+
+        <path d="M275 270C215 235 145 255 105 300C155 345 230 335 275 270Z" fill="#243B27" fill-opacity="0.3" stroke="#243B27" stroke-width="2"/>
+        <path d="M275 270C210 278 155 288 105 300" stroke="#243B27" stroke-width="1.5"/>
+
+        <path d="M225 365C280 335 355 350 395 395C340 435 265 425 225 365Z" fill="#E0953A" fill-opacity="0.25" stroke="#5A3A28" stroke-width="2"/>
+        <path d="M225 365C285 372 340 382 395 395" stroke="#5A3A28" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Column: Editorial Headline & Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 bg-creamDark border border-roast/15 px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-roast shadow-2xs">
+            <span class="w-2.5 h-2.5 rounded-full bg-amberSpice animate-pulse"></span>
+            <span>Uragasmanhandiya, Southern Province • Exporting Since 2010</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-[4.15rem] tracking-tight text-roast leading-[1.03]">
+            Authentic <span class="text-amberSpice relative inline-block">Ceylon
+              <svg class="w-full h-3 absolute -bottom-1 left-0 text-amberSpice/40" viewBox="0 0 200 12" preserveAspectRatio="none">
+                <path d="M2 9C55 2 145 2 198 9" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span> Cinnamon From Heart to Harvest.
+          </h1>
+
+          <p class="text-base sm:text-lg text-barkMid max-w-2xl leading-relaxed">
+            <strong>SOIN Cinnamon Export Lanka</strong> partners directly with traditional master peelers (<em>Karabawanno</em>) in Uragasmanhandiya to hand-roll delicate Alba &amp; C5 Special quills, aromatic quillings, fine powder, and pure bark &amp; leaf essential oils for global buyers.
+          </p>
+
+          <!-- Key Trust Badges -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-2 max-w-xl">
+            <div class="bg-white/70 backdrop-blur-xs border border-roast/10 rounded-2xl p-3.5 sm:p-4">
+              <div class="font-display font-bold text-2xl sm:text-3xl text-roast">2010</div>
+              <div class="text-xs text-barkMuted font-medium mt-0.5">Export Heritage</div>
+            </div>
+            <div class="bg-white/70 backdrop-blur-xs border border-roast/10 rounded-2xl p-3.5 sm:p-4">
+              <div class="font-display font-bold text-2xl sm:text-3xl text-amberSpice">0.01%</div>
+              <div class="text-xs text-barkMuted font-medium mt-0.5">Ultra-Low Coumarin</div>
+            </div>
+            <div class="bg-white/70 backdrop-blur-xs border border-roast/10 rounded-2xl p-3.5 sm:p-4">
+              <div class="font-display font-bold text-2xl sm:text-3xl text-roast">100%</div>
+              <div class="text-xs text-barkMuted font-medium mt-0.5">True <em>C. verum</em></div>
+            </div>
+          </div>
+
+          <!-- Primary CTAs -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <button onclick="openInquiryModal('Alba & C5 Special Quills')" class="bg-amberSpice hover:bg-amberHover text-espresso font-semibold px-7 py-3.5 rounded-full text-sm sm:text-base shadow-amberGlow transition-all flex items-center gap-2.5 cursor-pointer">
+              <span>Request Export Quote</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+            <a href="#grades" class="bg-white/80 hover:bg-white text-roast border border-roast/15 font-semibold px-6 py-3.5 rounded-full text-sm sm:text-base transition-all">
+              Explore Grades &amp; Oils
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Custom Botanical & Quill Composition Card with Parallax -->
+        <div class="lg:col-span-5 relative">
+          <div id="parallaxFront" class="relative bg-roast text-cream rounded-[2rem] p-6 sm:p-8 shadow-editorial overflow-hidden border border-amberSpice/25 transition-transform duration-150 ease-out">
+            <!-- Decorative radial amber light -->
+            <div class="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-amberSpice/20 blur-3xl pointer-events-none"></div>
+
+            <div class="flex items-center justify-between text-xs uppercase tracking-[0.18em] text-amberSpice font-semibold mb-4">
+              <span>True Ceylon Botanical</span>
+              <span>Cinnamomum verum</span>
+            </div>
+
+            <!-- Custom Detailed SVG Illustration: Rolled Cinnamon Quills, Botanical Branch & Mortar -->
+            <div class="animate-float-slow my-2">
+              <svg viewBox="0 0 420 300" class="w-full h-auto drop-shadow-xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Warm parchment backing plate -->
+                <ellipse cx="210" cy="155" rx="175" ry="118" fill="#1A0F09" stroke="#E0953A" stroke-opacity="0.35" stroke-width="1.5"/>
+
+                <!-- Botanical Cinnamon Stem & 3-Vein Leaves -->
+                <path d="M60 235C110 185 155 120 190 55" stroke="#78A86B" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- Left Leaf -->
+                <path d="M138 148C92 128 65 82 78 44C122 52 152 96 138 148Z" fill="#243B27" stroke="#8BC37A" stroke-width="1.8"/>
+                <path d="M138 148C115 110 96 76 78 44" stroke="#8BC37A" stroke-width="1.2"/>
+                <path d="M138 148C105 115 88 82 78 44" stroke="#8BC37A" stroke-width="1" stroke-dasharray="2 2"/>
+                <!-- Right Leaf -->
+                <path d="M166 104C205 72 258 76 284 108C252 142 198 140 166 104Z" fill="#243B27" stroke="#8BC37A" stroke-width="1.8"/>
+                <path d="M166 104C206 105 245 106 284 108" stroke="#8BC37A" stroke-width="1.2"/>
+
+                <!-- Bundle of Hand-Rolled Ceylon Cinnamon Quills -->
+                <g transform="translate(145, 130) rotate(-18)">
+                  <!-- Back Quill -->
+                  <rect x="0" y="0" width="185" height="24" rx="11" fill="#9A5B28" stroke="#E0953A" stroke-width="1.2"/>
+                  <ellipse cx="185" cy="12" rx="5" ry="12" fill="#5A3A28"/>
+                  <ellipse cx="185" cy="12" rx="2.5" ry="7" fill="#1A0F09"/>
+                  <!-- Middle Quill (Alba delicate spiral) -->
+                  <rect x="8" y="18" width="192" height="26" rx="12" fill="#C67D3B" stroke="#F6C88A" stroke-width="1.2"/>
+                  <path d="M22 22C80 20 140 24 192 22" stroke="#E8B06A" stroke-width="1.2" stroke-linecap="round"/>
+                  <ellipse cx="200" cy="31" rx="5.5" ry="13" fill="#6E4222"/>
+                  <ellipse cx="200" cy="31" rx="2.5" ry="8" fill="#1A0F09"/>
+                  <!-- Front Hero Quill -->
+                  <rect x="16" y="38" width="188" height="28" rx="13" fill="#E0953A" stroke="#F8D5A3" stroke-width="1.3"/>
+                  <path d="M30 43C90 41 145 45 196 43" stroke="#FFF0D4" stroke-width="1.3" stroke-linecap="round"/>
+                  <path d="M34 59C92 61 148 57 194 59" stroke="#9A5B28" stroke-width="1.3" stroke-linecap="round"/>
+                  <ellipse cx="204" cy="52" rx="6" ry="14" fill="#8A4F22"/>
+                  <ellipse cx="204" cy="52" rx="3" ry="8.5" fill="#1A0F09"/>
+                  <!-- Twine Tie -->
+                  <path d="M115 -3C118 22 118 46 115 70" stroke="#F6F2EC" stroke-width="2.5" stroke-dasharray="4 2"/>
+                </g>
+
+                <!-- Spice Dust / Aromatic Sparkles -->
+                <circle cx="315" cy="85" r="3" fill="#E0953A"/>
+                <circle cx="332" cy="102" r="2" fill="#F6F2EC" fill-opacity="0.7"/>
+                <circle cx="95" cy="215" r="2.5" fill="#E0953A"/>
+              </svg>
+            </div>
+
+            <div class="border-t border-cream/15 pt-4 mt-2 flex items-center justify-between text-xs sm:text-sm">
+              <div>
+                <div class="text-cream/65">Origin Hub</div>
+                <div class="font-display font-semibold text-cream">Uragasmanhandiya, Galle Dist.</div>
+              </div>
+              <a href="tel:+94776965820" class="text-right group">
+                <div class="text-cream/65">Direct Export Line</div>
+                <div class="font-display font-semibold text-amberSpice group-hover:underline">+94 77 696 5820</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE CEYLON CINNAMON GRADE & PRODUCT SHOWCASE -->
+  <section id="grades" class="py-16 sm:py-24 bg-creamDark/65 border-y border-roast/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal-item">
+        <div>
+          <span class="text-xs uppercase tracking-[0.2em] text-amberSpice font-bold">Export Catalog &amp; Specifications</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-roast mt-2">
+            Ceylon Grades &amp; Botanical Extracts
+          </h2>
+        </div>
+        <p class="text-barkMid max-w-md text-sm sm:text-base">
+          Select a product category below to inspect grading standards, aroma profiles, packaging options, and request export pricing.
+        </p>
+      </div>
+
+      <!-- Interactive Category Tabs -->
+      <div class="flex flex-wrap gap-2.5 mb-8 reveal-item" role="tablist" aria-label="Ceylon Cinnamon Product Categories">
+        <button data-tab="quills" class="grade-tab active-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-roast text-cream shadow-sm">
+          Quills (Alba &amp; C5 Special)
+        </button>
+        <button data-tab="quilling" class="grade-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-white/80 text-roast hover:bg-white border border-roast/10">
+          Quillings
+        </button>
+        <button data-tab="powder" class="grade-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-white/80 text-roast hover:bg-white border border-roast/10">
+          Pure Cinnamon Powder
+        </button>
+        <button data-tab="oils" class="grade-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-white/80 text-roast hover:bg-white border border-roast/10">
+          Bark &amp; Leaf Essential Oil
+        </button>
+      </div>
+
+      <!-- Dynamic Product Showcase Container -->
+      <div id="productShowcase" class="reveal-item">
+        <!-- Populated & smoothly transitioned via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CEYLON CRAFT & BOTANICAL DIFFERENCE -->
+  <section id="craft" class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal-item">
+        <span class="text-xs uppercase tracking-[0.2em] text-amberSpice font-bold">Why True Ceylon Matters</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-roast mt-2">
+          Crafted by Hand in Southern Sri Lanka
+        </h2>
+        <p class="text-barkMid mt-3 text-sm sm:text-base">
+          Unlike coarse Cassia bark, genuine Sri Lankan <em>Cinnamomum verum</em> offers multi-layered paper-thin quills, sweet citrus-floral notes, and naturally negligible coumarin levels.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Card 1 -->
+        <div class="bg-white/75 backdrop-blur-xs border border-roast/10 rounded-3xl p-7 shadow-editorial reveal-item">
+          <div class="w-12 h-12 rounded-2xl bg-amberSpice/15 text-amberSpice flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v18M5 8l7-5 7 5M4 16c4-2 12-2 16 0"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-roast mb-2">Precision Bark Peeling</h3>
+          <p class="text-barkMid text-sm leading-relaxed">
+            Skilled peelers in Uragasmanhandiya strip only the tender inner bark, telescope-lapping delicate layers into uniform quills with brass &amp; steel knives.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white/75 backdrop-blur-xs border border-roast/10 rounded-3xl p-7 shadow-editorial reveal-item">
+          <div class="w-12 h-12 rounded-2xl bg-amberSpice/15 text-amberSpice flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-roast mb-2">Sun-Cured &amp; Moisture Controlled</h3>
+          <p class="text-barkMid text-sm leading-relaxed">
+            Naturally dried under tropical sunlight and carefully conditioned to export moisture standards so essential oils remain locked inside every quill.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white/75 backdrop-blur-xs border border-roast/10 rounded-3xl p-7 shadow-editorial reveal-item">
+          <div class="w-12 h-12 rounded-2xl bg-amberSpice/15 text-amberSpice flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-roast mb-2">Export-Ready Traceability</h3>
+          <p class="text-barkMid text-sm leading-relaxed">
+            Vacuum-sealed cartons, food-grade liners, and batch traceability from Uragasmanhandiya plantations to ports across Europe, the Middle East, North America, and Asia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE TIMELINE SINCE 2010 -->
+  <section id="heritage" class="py-16 sm:py-24 bg-roast text-cream relative overflow-hidden">
+    <!-- Subtle Botanical Line Accent -->
+    <div class="pointer-events-none absolute -bottom-20 -left-16 w-80 h-80 opacity-15">
+      <svg viewBox="0 0 300 300" fill="none">
+        <path d="M30 270C90 190 150 120 250 40" stroke="#E0953A" stroke-width="3" stroke-linecap="round"/>
+        <path d="M120 155C80 125 75 75 105 50C140 68 155 115 120 155Z" fill="#E0953A"/>
+        <path d="M180 95C215 70 255 85 268 120C235 142 195 130 180 95Z" fill="#E0953A"/>
+      </svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-2xl mb-14 reveal-item">
+        <span class="text-xs uppercase tracking-[0.2em] text-amberSpice font-bold">Our Journey</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl mt-2">
+          Exporting True Ceylon Cinnamon Since 2010
+        </h2>
+        <p class="text-cream/75 mt-3 text-sm sm:text-base">
+          Over fifteen years of dedicated sourcing, grading, and exporting from the heart of Sri Lanka’s cinnamon belt in Uragasmanhandiya.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div class="bg-espresso/85 border border-cream/10 rounded-3xl p-6 reveal-item">
+          <div class="font-display font-extrabold text-3xl text-amberSpice">2010</div>
+          <div class="font-display font-bold text-lg text-cream mt-2">Foundations in Uragasmanhandiya</div>
+          <p class="text-cream/70 text-sm mt-2 leading-relaxed">
+            SOIN Cinnamon Export Lanka begins direct sourcing and quill preparation with local master peelers in Southern Sri Lanka.
+          </p>
+        </div>
+
+        <div class="bg-espresso/85 border border-cream/10 rounded-3xl p-6 reveal-item">
+          <div class="font-display font-extrabold text-3xl text-amberSpice">2014</div>
+          <div class="font-display font-bold text-lg text-cream mt-2">Fine Grade &amp; Quilling Expansion</div>
+          <p class="text-cream/70 text-sm mt-2 leading-relaxed">
+            Expanded sorting and grading lines for Alba, C5 Special, and premium quillings tailored to artisan bakers and spice blenders.
+          </p>
+        </div>
+
+        <div class="bg-espresso/85 border border-cream/10 rounded-3xl p-6 reveal-item">
+          <div class="font-display font-extrabold text-3xl text-amberSpice">2019</div>
+          <div class="font-display font-bold text-lg text-cream mt-2">Powder Milling &amp; Essential Oils</div>
+          <p class="text-cream/70 text-sm mt-2 leading-relaxed">
+            Introduced finely milled pure Ceylon cinnamon powder alongside steam-distilled cinnamon bark and leaf essential oils.
+          </p>
+        </div>
+
+        <div class="bg-espresso/85 border border-amberSpice/40 rounded-3xl p-6 reveal-item">
+          <div class="font-display font-extrabold text-3xl text-amberSpice">Today</div>
+          <div class="font-display font-bold text-lg text-cream mt-2">Global B2B &amp; Bulk Supply</div>
+          <p class="text-cream/70 text-sm mt-2 leading-relaxed">
+            Serving international importers, food manufacturers, and wellness brands with reliable shipments straight from Sri Lanka.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPORT DESK & DIRECT INQUIRY SECTION -->
+  <section id="export-desk" class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Location & Direct Contact Card -->
+        <div class="lg:col-span-5 bg-roast text-cream rounded-[2rem] p-7 sm:p-9 shadow-editorial space-y-6 reveal-item">
+          <div>
+            <span class="text-xs uppercase tracking-[0.2em] text-amberSpice font-bold">Direct Export Desk</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-2">
+              Connect With SOIN Cinnamon Export Lanka
+            </h2>
+            <p class="text-cream/75 text-sm mt-2 leading-relaxed">
+              Reach out for current FOB/CIF pricing, sample dispatch, grade specifications, and container or pallet lead times.
+            </p>
+          </div>
+
+          <div class="space-y-4 border-t border-cream/15 pt-6 text-sm">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-amberSpice/15 text-amberSpice flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-cream/60 text-xs uppercase tracking-wider">Location</div>
+                <div class="font-display font-semibold text-base text-cream">Uragasmanhandiya, Sri Lanka</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-amberSpice/15 text-amberSpice flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-cream/60 text-xs uppercase tracking-wider">Telephone &amp; Export Line</div>
+                <a href="tel:+94776965820" class="font-display font-bold text-lg text-amberSpice hover:underline">+94 77 696 5820</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-amberSpice/15 text-amberSpice flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-cream/60 text-xs uppercase tracking-wider">Established</div>
+                <div class="font-display font-semibold text-base text-cream">Exporting Since 2010</div>
+              </div>
+            </div>
+          </div>
+
+          <button onclick="openInquiryModal()" class="w-full bg-amberSpice hover:bg-amberHover text-espresso font-bold py-3.5 rounded-xl transition-all shadow-amberGlow cursor-pointer">
+            Launch Full-Screen Inquiry Modal
+          </button>
+        </div>
+
+        <!-- Inline Export Inquiry Form -->
+        <div class="lg:col-span-7 bg-white/80 backdrop-blur-xs border border-roast/10 rounded-[2rem] p-7 sm:p-9 shadow-editorial reveal-item">
+          <h3 class="font-display font-bold text-2xl text-roast mb-1">Send an Export Inquiry</h3>
+          <p class="text-barkMid text-sm mb-6">
+            Specify your required cinnamon grade, volume, destination country, and packaging preferences.
+          </p>
+
+          <form id="inlineInquiryForm" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1.5">Your Name *</label>
+                <input type="text" required placeholder="Nimal Perera" class="w-full px-4 py-3 rounded-xl bg-cream border border-roast/15 text-roast focus:outline-none focus:border-amberSpice" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1.5">Company / Organization</label>
+                <input type="text" placeholder="Global Spice Imports Ltd." class="w-full px-4 py-3 rounded-xl bg-cream border border-roast/15 text-roast focus:outline-none focus:border-amberSpice" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1.5">Email Address *</label>
+                <input type="email" required placeholder="procurement@company.com" class="w-full px-4 py-3 rounded-xl bg-cream border border-roast/15 text-roast focus:outline-none focus:border-amberSpice" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1.5">Product / Grade *</label>
+                <select id="inlineProductSelect" class="w-full px-4 py-3 rounded-xl bg-cream border border-roast/15 text-roast focus:outline-none focus:border-amberSpice">
+                  <option value="Ceylon Cinnamon Quills — Alba">Ceylon Cinnamon Quills — Alba</option>
+                  <option value="Ceylon Cinnamon Quills — C5 Special">Ceylon Cinnamon Quills — C5 Special</option>
+                  <option value="Ceylon Cinnamon Quillings">Ceylon Cinnamon Quillings</option>
+                  <option value="Pure Ceylon Cinnamon Powder">Pure Ceylon Cinnamon Powder</option>
+                  <option value="Cinnamon Bark & Leaf Essential Oil">Cinnamon Bark &amp; Leaf Essential Oil</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1.5">Estimated Quantity (kg / L)</label>
+                <input type="text" placeholder="e.g., 500 kg or 200 L" class="w-full px-4 py-3 rounded-xl bg-cream border border-roast/15 text-roast focus:outline-none focus:border-amberSpice" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1.5">Destination Port / Country</label>
+                <input type="text" placeholder="e.g., Hamburg, Dubai, New York" class="w-full px-4 py-3 rounded-xl bg-cream border border-roast/15 text-roast focus:outline-none focus:border-amberSpice" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1.5">Cut Length, Mesh or Oil Specs / Notes</label>
+              <textarea rows="3" placeholder="Share cut lengths (e.g., 5 inch / 10 inch quills), mesh size, or sample requirements..." class="w-full px-4 py-3 rounded-xl bg-cream border border-roast/15 text-roast focus:outline-none focus:border-amberSpice"></textarea>
+            </div>
+
+            <div id="inlineFormFeedback" class="hidden p-4 rounded-xl bg-leafDeep/10 border border-leafDeep/30 text-leafDeep text-sm font-medium">
+              Thank you! Your export inquiry has been prepared for <strong>SOIN Cinnamon Export Lanka</strong> (Uragasmanhandiya, Sri Lanka • Tel: +94 77 696 5820). Our export desk will follow up promptly.
+            </div>
+
+            <button type="submit" class="w-full sm:w-auto bg-roast hover:bg-espresso text-cream font-semibold px-8 py-3.5 rounded-xl transition-all cursor-pointer">
+              Submit Export Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-espresso text-cream/80 py-12 border-t border-cream/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-sm">
+      <div>
+        <div class="font-display font-bold text-lg text-cream">
+          SOIN <span class="text-amberSpice">CINNAMON</span> EXPORT LANKA
+        </div>
+        <p class="text-cream/60 text-xs mt-1">
+          Uragasmanhandiya, Sri Lanka • Tel: <a href="tel:+94776965820" class="text-amberSpice hover:underline">+94 77 696 5820</a> • Since 2010
+        </p>
+      </div>
+      <div class="text-xs text-cream/60 text-center sm:text-right">
+        Genuine Sri Lankan <em>Cinnamomum verum</em> Quills, Quillings, Powder &amp; Essential Oils.
+      </div>
+    </div>
+  </footer>
+
+  <!-- EXPORT INQUIRY MODAL -->
+  <div id="inquiryModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/75 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-cream text-roast w-full max-w-xl rounded-[2rem] p-6 sm:p-8 shadow-2xl border border-roast/15 relative max-h-[92vh] overflow-y-auto">
+      <button onclick="closeInquiryModal()" aria-label="Close Inquiry Modal" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-creamDark hover:bg-roast/10 flex items-center justify-center text-roast transition-colors cursor-pointer">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <span class="text-xs uppercase tracking-[0.2em] text-amberSpice font-bold">SOIN Cinnamon Export Lanka</span>
+      <h3 id="modalTitle" class="font-display font-extrabold text-2xl sm:text-3xl text-roast mt-1">
+        Export Quote &amp; Sample Request
+      </h3>
+      <p class="text-barkMid text-xs sm:text-sm mt-1.5">
+        Uragasmanhandiya, Sri Lanka • Direct Phone: <a href="tel:+94776965820" class="font-semibold text-roast underline">+94 77 696 5820</a> • Exporting Since 2010
+      </p>
+
+      <form id="modalInquiryForm" class="space-y-4 mt-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1">Full Name *</label>
+            <input type="text" required placeholder="Your name" class="w-full px-4 py-2.5 rounded-xl bg-white border border-roast/15 text-sm focus:outline-none focus:border-amberSpice" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1">Business Email *</label>
+            <input type="email" required placeholder="you@business.com" class="w-full px-4 py-2.5 rounded-xl bg-white border border-roast/15 text-sm focus:outline-none focus:border-amberSpice" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1">Selected Product / Grade</label>
+            <select id="modalProductSelect" class="w-full px-4 py-2.5 rounded-xl bg-white border border-roast/15 text-sm focus:outline-none focus:border-amberSpice">
+              <option value="Alba & C5 Special Quills">Alba &amp; C5 Special Quills</option>
+              <option value="Alba Quills (Premium Slim)">Alba Quills (Premium Slim)</option>
+              <option value="C5 Special Quills">C5 Special Quills</option>
+              <option value="Ceylon Cinnamon Quillings">Ceylon Cinnamon Quillings</option>
+              <option value="Pure Ceylon Cinnamon Powder">Pure Ceylon Cinnamon Powder</option>
+              <option value="Cinnamon Bark & Leaf Essential Oil">Cinnamon Bark &amp; Leaf Essential Oil</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1">Target Volume / Incoterms</label>
+            <input type="text" placeholder="e.g., 250 kg FOB Colombo" class="w-full px-4 py-2.5 rounded-xl bg-white border border-roast/15 text-sm focus:outline-none focus:border-amberSpice" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-roast mb-1">Additional Specifications</label>
+          <textarea rows="3" placeholder="Tell us about your market, packaging format, or sample request..." class="w-full px-4 py-2.5 rounded-xl bg-white border border-roast/15 text-sm focus:outline-none focus:border-amberSpice"></textarea>
+        </div>
+
+        <div id="modalFormFeedback" class="hidden p-3.5 rounded-xl bg-leafDeep/10 border border-leafDeep/30 text-leafDeep text-sm font-medium">
+          Inquiry logged! Reach SOIN Cinnamon Export Lanka directly at <strong>+94 77 696 5820</strong> (Uragasmanhandiya, Sri Lanka) for rapid export coordination.
+        </div>
+
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeInquiryModal()" class="px-5 py-2.5 rounded-xl text-sm font-medium text-barkMid hover:bg-creamDark transition-colors cursor-pointer">
+            Cancel
+          </button>
+          <button type="submit" class="bg-amberSpice hover:bg-amberHover text-espresso font-bold px-6 py-2.5 rounded-xl text-sm shadow-amberGlow transition-all cursor-pointer">
+            Send Inquiry
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT: SHOWCASE DATA, TABS, PARALLAX, SCROLL REVEAL & MODAL -->
+  <script>
+    // Product & Grade catalog data for Ceylon Cinnamon Quills (Alba & C5 Special), Quillings, Powder, and Bark & Leaf Oil
+    const CATALOG_DATA = {
+      quills: {
+        badge: "Hand-Rolled Multi-Layer Quills",
+        title: "Ceylon Cinnamon Quills — Alba & C5 Special",
+        subtitle: "Delicate, golden-tan rolled quills crafted by skilled peelers in Uragasmanhandiya with sweet floral warmth.",
+        items: [
+          {
+            grade: "GRADE ALBA",
+            name: "Alba Quills",
+            diameter: "Up to 6 mm diameter",
+            origin: "Uragasmanhandiya, Sri Lanka",
+            description: "The finest and most prized Ceylon quill grade—pencil-thin, smooth, and delicately sweet with high aesthetic appeal for gourmet and specialty buyers.",
+            specs: ["Diameter: ≤ 6 mm", "Aroma: Sweet, floral, warm", "Packing: Vacuum / Carton"]
+          },
+          {
+            grade: "GRADE C5 SPECIAL",
+            name: "C5 Special Quills",
+            diameter: "Up to 16 mm diameter",
+            origin: "Uragasmanhandiya, Sri Lanka",
+            description: "A benchmark export grade offering balanced quill thickness, rich natural oil retention, and consistent roll integrity for culinary and foodservice trade.",
+            specs: ["Diameter: ≤ 16 mm", "Aroma: Rich, citrus-sweet", "Packing: Export Cartons"]
+          }
+        ]
+      },
+      quilling: {
+        badge: "Broken & Split Quill Pieces",
+        title: "Ceylon Cinnamon Quillings",
+        subtitle: "Aromatic splits and broken pieces of genuine Ceylon quills—ideal for blending, infusions, and cost-effective bulk use.",
+        items: [
+          {
+            grade: "EXPORT QUILLINGS",
+            name: "Pure Ceylon Quillings",
+            diameter: "Pieces & split quills",
+            origin: "Uragasmanhandiya, Sri Lanka",
+            description: "Retains the authentic sweet fragrance and flavor of whole Ceylon quills while offering convenient sizing for tea blends, spice mixes, and extractions.",
+            specs: ["100% True C. verum", "Clean & sorted", "Bulk Bags / Cartons"]
+          }
+        ]
+      },
+      powder: {
+        badge: "Finely Milled Spice",
+        title: "Pure Ceylon Cinnamon Powder",
+        subtitle: "Milled from genuine Sri Lankan cinnamon for bakeries, confections, beverages, and health-conscious formulations.",
+        items: [
+          {
+            grade: "FINE MILLED POWDER",
+            name: "Pure Ceylon Cinnamon Powder",
+            diameter: "Uniform fine mesh",
+            origin: "Uragasmanhandiya, Sri Lanka",
+            description: "Warm golden-brown powder with naturally low coumarin and a smooth, non-harsh sweetness that elevates pastries, cereals, and functional blends.",
+            specs: ["No fillers or Cassia", "Aromatic & smooth", "Food-Grade Liners"]
+          }
+        ]
+      },
+      oils: {
+        badge: "Steam-Distilled Botanical Extracts",
+        title: "Cinnamon Bark & Leaf Essential Oil",
+        subtitle: "Pure aromatic oils extracted from Ceylon cinnamon bark and leaves for perfumery, aromatherapy, and flavoring.",
+        items: [
+          {
+            grade: "BARK & LEAF OIL",
+            name: "Cinnamon Bark & Leaf Essential Oil",
+            diameter: "Pure essential oils",
+            origin: "Uragasmanhandiya, Sri Lanka",
+            description: "Available in Cinnamon Bark Oil (rich, warm, spicy-sweet) and Cinnamon Leaf Oil (clove-like warm botanical notes) for commercial and specialty formulators.",
+            specs: ["Bark Oil & Leaf Oil", "Batch tested", "Amber / Drum Packaging"]
+          }
+        ]
+      }
+    };
+
+    const showcaseEl = document.getElementById('productShowcase');
+    const tabButtons = document.querySelectorAll('.grade-tab');
+
+    function renderShowcase(categoryKey) {
+      const data = CATALOG_DATA[categoryKey];
+      if (!data) return;
+
+      const gridCols = data.items.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1 max-w-3xl';
+
+      const cardsHtml = data.items.map((item) => `
+        <div class="bg-white/85 backdrop-blur-xs border border-roast/10 rounded-3xl p-6 sm:p-8 shadow-editorial flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-amberSpice/20 text-roast">
+                ${item.grade}
+              </span>
+              <span class="text-xs font-medium text-barkMuted">${item.diameter}</span>
+            </div>
+            <h4 class="font-display font-bold text-2xl text-roast">${item.name}</h4>
+            <p class="text-xs text-barkMuted mt-0.5 mb-3">Origin: ${item.origin}</p>
+            <p class="text-barkMid text-sm leading-relaxed mb-5">${item.description}</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              ${item.specs.map(spec => `
+                <span class="text-xs bg-cream border border-roast/10 text-roast/90 px-3 py-1.5 rounded-xl font-medium">${spec}</span>
+              `).join('')}
+            </div>
+          </div>
+          <button onclick="openInquiryModal('${item.name}')" class="w-full sm:w-max bg-roast hover:bg-espresso text-cream font-semibold text-sm px-6 py-3 rounded-xl transition-all inline-flex items-center justify-center gap-2 cursor-pointer">
+            <span>Inquire About ${item.name}</span>
+            <svg class="w-4 h-4 text-amberSpice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      `).join('');
+
+      showcaseEl.innerHTML = `
+        <div class="bg-roast text-cream rounded-[2rem] p-6 sm:p-8 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs uppercase tracking-[0.18em] text-amberSpice font-semibold">${data.badge}</span>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl mt-1">${data.title}</h3>
+            <p class="text-cream/75 text-sm mt-1 max-w-2xl">${data.subtitle}</p>
+          </div>
+          <a href="tel:+94776965820" class="shrink-0 inline-flex items-center gap-2 bg-amberSpice hover:bg-amberHover text-espresso font-semibold text-sm px-5 py-3 rounded-full transition-colors">
+            <span>Call +94 77 696 5820</span>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 ${gridCols} gap-6">${cardsHtml}</div>
+      `;
+    }
+
+    // Tab click listeners
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach((b) => {
+          b.classList.remove('bg-roast', 'text-cream', 'shadow-sm');
+          b.classList.add('bg-white/80', 'text-roast', 'border', 'border-roast/10');
+        });
+        btn.classList.remove('bg-white/80', 'text-roast', 'border', 'border-roast/10');
+        btn.classList.add('bg-roast', 'text-cream', 'shadow-sm');
+        renderShowcase(btn.dataset.tab);
+      });
+    });
+
+    // Initial render
+    renderShowcase('quills');
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', !isHidden);
+      menuIconOpen.classList.toggle('hidden', isHidden);
+      menuIconClose.classList.toggle('hidden', !isHidden);
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    // Layered Parallax on scroll
+    const parallaxBack = document.getElementById('parallaxBack');
+    const parallaxFront = document.getElementById('parallaxFront');
+
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y < 900) {
+        if (parallaxBack) parallaxBack.style.transform = `translate3d(0, ${y * 0.14}px, 0)`;
+        if (parallaxFront) parallaxFront.style.transform = `translate3d(0, ${y * -0.05}px, 0)`;
+      }
+    }, { passive: true });
+
+    // IntersectionObserver for smooth scroll-reveal motion
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal-item').forEach((el) => revealObserver.observe(el));
+
+    // Export Inquiry Modal logic
+    const inquiryModal = document.getElementById('inquiryModal');
+    const modalProductSelect = document.getElementById('modalProductSelect');
+
+    function openInquiryModal(preselectedProduct = '') {
+      if (preselectedProduct) {
+        const options = Array.from(modalProductSelect.options);
+        const match = options.find(opt => opt.value.toLowerCase().includes(preselectedProduct.toLowerCase()) || preselectedProduct.toLowerCase().includes(opt.value.toLowerCase()));
+        if (match) {
+          modalProductSelect.value = match.value;
+        }
+      }
+      inquiryModal.classList.remove('hidden');
+      inquiryModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeInquiryModal() {
+      inquiryModal.classList.add('hidden');
+      inquiryModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    inquiryModal.addEventListener('click', (e) => {
+      if (e.target === inquiryModal) closeInquiryModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !inquiryModal.classList.contains('hidden')) {
+        closeInquiryModal();
+      }
+    });
+
+    // Form submission feedback (no alert() used)
+    document.getElementById('inlineInquiryForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('inlineFormFeedback').classList.remove('hidden');
+      e.target.reset();
+    });
+
+    document.getElementById('modalInquiryForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('modalFormFeedback').classList.remove('hidden');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
